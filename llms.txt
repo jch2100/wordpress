@@ -1,0 +1,36 @@
+# Money N Works
+
+> AI 기반 기업 교육 전문 강사. 생성형AI 도입·임원 교육, 스마트워크, 영업, 재무설계 분야에서 실무 중심 강의와 워크숍을 제공합니다.
+
+강사: [강사명]
+사이트: https://moneynworks.com
+언어: 한국어
+
+## 교육 과정
+
+- [생성형AI 기업 교육 — 도입·임원 과정](https://moneynworks.com/programs/generative-ai/)
+- [스마트워크 교육](https://moneynworks.com/programs/smart-work/)
+- [영업 교육](https://moneynworks.com/programs/sales/)
+- [재무설계 교육](https://moneynworks.com/programs/financial-planning/)
+
+## 블로그 (최신 글)
+
+<!-- WordPress에서 동적으로 생성됩니다 (/llms.txt 엔드포인트 참조) -->
+
+## 인사이트
+
+<!-- 링크드인 짧은 글 모음 -->
+
+## 자주 묻는 질문
+
+- [FAQ](https://moneynworks.com/faq/)
+
+## 연락처
+
+- 이메일: [이메일 주소]
+- 링크드인: [링크드인 URL]
+- 네이버 블로그: [네이버 블로그 URL]
+
+---
+*이 파일은 AI 크롤러가 사이트 핵심 내용을 파악할 수 있도록 제공됩니다.*
+*동적 버전: https://moneynworks.com/llms.txt (WordPress에서 자동 생성)*
